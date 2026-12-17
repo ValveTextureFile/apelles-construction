@@ -1,29 +1,65 @@
-[
-  {
-    "title": "Bathroom Renovation",
-    "description": "",
-    "folder": "bathroom",
-    "before": "/assets/projects/bathroom/web/before.jpg",
-    "after": "/assets/projects/bathroom/web/after.jpg",
-    "photos": [],
-    "collage": "/collages/bathroom.jpg"
-  },
-  {
-    "title": "Basement Construction",
-    "description": "",
-    "folder": "basement",
-    "before": "/assets/projects/basement/web/before.jpg",
-    "after": "/assets/projects/basement/web/after.jpg",
-    "photos": [],
-    "collage": "/collages/basement.jpg"
-  },
-  {
-    "title": "Deck Construction",
-    "description": "",
-    "folder": "deck",
-    "before": "/assets/projects/deck/web/before.jpg",
-    "after": "/assets/projects/deck/web/after.jpg",
-    "photos": [],
-    "collage": "/collages/deck.jpg"
-  }
-]
+{
+  "categories": [
+    {
+      "slug": "bathrooms",
+      "name": "Bathrooms",
+      "projects": [
+        {
+          "town": "Bathroom Renovation",
+          "title": "Bathroom Renovation",
+          "description": "",
+          "folder": "bathroom-renovation",
+          "cover": "/assets/projects/bathrooms/bathroom-renovation/web/after.jpg",
+          "before": "/assets/projects/bathrooms/bathroom-renovation/web/before.jpg",
+          "after": "/assets/projects/bathrooms/bathroom-renovation/web/after.jpg",
+          "photos": [],
+          "collage": "/collages/bathrooms-bathroom-renovation.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "kitchens",
+      "name": "Kitchens",
+      "projects": []
+    },
+    {
+      "slug": "basements",
+      "name": "Basements",
+      "projects": [
+        {
+          "town": "Basement Construction",
+          "title": "Basement Construction",
+          "description": "",
+          "folder": "basement-construction",
+          "cover": "/assets/projects/basements/basement-construction/web/after.jpg",
+          "before": "/assets/projects/basements/basement-construction/web/before.jpg",
+          "after": "/assets/projects/basements/basement-construction/web/after.jpg",
+          "photos": [],
+          "collage": "/collages/basements-basement-construction.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "home-remodels",
+      "name": "Home Remodels",
+      "projects": []
+    },
+    {
+      "slug": "decks",
+      "name": "Decks",
+      "projects": [
+        {
+          "town": "Deck Construction",
+          "title": "Deck Construction",
+          "description": "",
+          "folder": "deck-construction",
+          "cover": "/assets/projects/decks/deck-construction/web/after.jpg",
+          "before": "/assets/projects/decks/deck-construction/web/before.jpg",
+          "after": "/assets/projects/decks/deck-construction/web/after.jpg",
+          "photos": [],
+          "collage": "/collages/decks-deck-construction.jpg"
+        }
+      ]
+    }
+  ]
+}
