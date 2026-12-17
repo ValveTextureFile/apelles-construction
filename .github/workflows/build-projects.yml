@@ -1,0 +1,48 @@
+# Runs whenever photos are added to assets/projects/.
+# Makes web-sized copies, before/after collages, and projects.json, then republishes the site.
+name: Build project photos
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/projects/**"
+      - "scripts/**"
+      - ".github/workflows/build-projects.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: build-projects
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow pillow-heif
+      - run: python scripts/build_projects.py
+      - name: Save the results
+        run: |
+          git config user.name "photo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets/projects collages projects.json
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+            exit 0
+          fi
+          git commit -m "Build project photos and collages"
+          git push
+      - name: Republish the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages will rebuild on its own."

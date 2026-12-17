@@ -29,17 +29,19 @@
 
         <div class="project-slider fly-in">
 
+            <div id="project-slides">
+            <!-- Filled in from /projects.json. These stay as a backup if it cannot load. -->
             <div class="project-slide active">
                 <h2>Basement Construction</h2>
                 <div class="before-after">
                     <div>
                         <span>Before</span>
-                        <img src="/assets/projects/basement/before.jpg" alt="Kitchen before remodel">
+                        <img src="/assets/projects/basement/web/before.jpg" alt="Basement before construction">
                     </div>
 
                     <div>
                         <span>After</span>
-                        <img src="/assets/projects/basement/after.jpg" alt="Kitchen after remodel">
+                        <img src="/assets/projects/basement/web/after.jpg" alt="Basement after construction">
                     </div>
                 </div>
             </div>
@@ -50,12 +52,12 @@
                 <div class="before-after">
                     <div>
                         <span>Before</span>
-                        <img src="/assets/projects/bathroom/before.jpg" alt="Bathroom before renovation">
+                        <img src="/assets/projects/bathroom/web/before.jpg" alt="Bathroom before renovation">
                     </div>
 
                     <div>
                         <span>After</span>
-                        <img src="/assets/projects/bathroom/after.jpg" alt="Bathroom after renovation">
+                        <img src="/assets/projects/bathroom/web/after.jpg" alt="Bathroom after renovation">
                     </div>
                 </div>
             </div>
@@ -66,19 +68,21 @@
                 <div class="before-after">
                     <div>
                         <span>Before</span>
-                        <img src="/assets/projects/deck/before.png" alt="Deck before construction">
+                        <img src="/assets/projects/deck/web/before.jpg" alt="Deck before construction">
                     </div>
 
                     <div>
                         <span>After</span>
-                        <img src="/assets/projects/deck/after.png" alt="Deck after construction">
+                        <img src="/assets/projects/deck/web/after.jpg" alt="Deck after construction">
                     </div>
                 </div>
             </div>
 
+            </div>
+
             <div class="slider-controls">
-                <button onclick="previousProject()"><strong>&larr;</strong></button>
-                <button onclick="nextProject()"><strong>&rarr;</strong></button>
+                <button onclick="previousProject()" aria-label="Previous project"><strong>&larr;</strong></button>
+                <button onclick="nextProject()" aria-label="Next project"><strong>&rarr;</strong></button>
             </div>
             <div class="slider-dots">
                 <span class="dot active-dot"></span>
