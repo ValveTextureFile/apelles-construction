@@ -581,3 +581,35 @@ footer {
         gap: 12px;
     }
 }
+/* EXTRA PROJECT PHOTOS (added by projects.json) */
+
+.project-desc {
+    text-align: center;
+    color: #bdbdbd;
+    margin: -18px auto 28px;
+    max-width: 700px;
+}
+
+.project-photos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.project-photos img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    transition: transform .4s ease;
+}
+
+.project-photos a:hover img {
+    transform: scale(1.04);
+}
+
+.dot {
+    cursor: pointer;
+}

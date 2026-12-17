@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Bathroom Renovation",
+    "description": "",
+    "folder": "bathroom",
+    "before": "/assets/projects/bathroom/web/before.jpg",
+    "after": "/assets/projects/bathroom/web/after.jpg",
+    "photos": [],
+    "collage": "/collages/bathroom.jpg"
+  },
+  {
+    "title": "Deck Construction",
+    "description": "",
+    "folder": "deck",
+    "before": "/assets/projects/deck/web/before.jpg",
+    "after": "/assets/projects/deck/web/after.jpg",
+    "photos": [],
+    "collage": "/collages/deck.jpg"
+  },
+  {
+    "title": "Basement Construction",
+    "description": "",
+    "folder": "basement",
+    "before": "/assets/projects/basement/web/before.jpg",
+    "after": "/assets/projects/basement/web/after.jpg",
+    "photos": [],
+    "collage": "/collages/basement.jpg"
+  }
+]
