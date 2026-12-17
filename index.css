@@ -613,3 +613,160 @@ footer {
 .dot {
     cursor: pointer;
 }
+
+/* PROJECTS BY TYPE AND TOWN */
+
+.project-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 auto 34px;
+    max-width: 1300px;
+}
+
+.project-tabs button {
+    font: inherit;
+    font-weight: 700;
+    color: #f5f5f5;
+    background: #181818;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 999px;
+    padding: 10px 20px;
+    margin: 0;
+    box-shadow: none;
+    cursor: pointer;
+    transition: background .3s, color .3s;
+}
+
+.project-tabs button span {
+    opacity: .6;
+    margin-left: 4px;
+}
+
+.project-tabs button[aria-selected="true"] {
+    background: #e29a2a;
+    color: #0f0f0f;
+    border-color: #e29a2a;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    max-width: 1300px;
+    margin: 0 auto 60px;
+}
+
+.project-card {
+    font: inherit;
+    color: inherit;
+    text-align: left;
+    background: #181818;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    box-shadow: 0 20px 50px rgba(0,0,0,.4);
+    transition: transform .3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+}
+
+.project-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.project-card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 16px 20px 20px;
+}
+
+.project-card-text strong {
+    color: #e29a2a;
+    font-size: 1.3rem;
+}
+
+.project-card-text small {
+    color: #9a9a9a;
+}
+
+.project-empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #9a9a9a;
+    padding: 40px 0;
+}
+
+.gallery {
+    width: min(1200px, 94vw);
+    max-height: 92vh;
+    margin: auto;
+    background: #0f0f0f;
+    color: #f5f5f5;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 22px;
+    padding: 26px;
+}
+
+.gallery::backdrop {
+    background: rgba(0,0,0,.8);
+}
+
+.gallery-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.gallery-top h2 {
+    color: #e29a2a;
+    font-size: 2rem;
+}
+
+.gallery-top p {
+    color: #bdbdbd;
+}
+
+.gallery-close {
+    font-size: 2rem;
+    line-height: 1;
+    width: 48px;
+    height: 48px;
+    flex: none;
+    border-radius: 50%;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+    background: #222;
+    color: #fff;
+    cursor: pointer;
+}
+
+.gallery .before-after img {
+    height: 380px;
+}
+
+@media (max-width: 700px) {
+    .gallery {
+        padding: 16px;
+    }
+    .gallery .before-after {
+        grid-template-columns: 1fr;
+    }
+    .gallery .before-after img {
+        height: 260px;
+    }
+}
